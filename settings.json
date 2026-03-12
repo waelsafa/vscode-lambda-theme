@@ -555,6 +555,5 @@
     "editor.multiCursorLimit": 100000,
     "githubPullRequests.pullBranch": "never",
     "git.autofetch": true,
-    "chat.mcp.autostart": "never",
     "chat.viewSessions.orientation": "stacked"
 }
